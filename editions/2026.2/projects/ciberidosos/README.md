@@ -66,15 +66,11 @@ Faremos uma apresentação de golpes comuns:
 
 Mostraremos notícias, imagens ou vídeos e casos reais para tornar os conceitos mais palatáveis. Além disso, faremos simulações intercaladas com a explicação para mostrar como essas situações podem ocorrer.
 
-As ferramentas que o grupo vai usar para as simulações estão abaixo, disponíveis no GitHub:
-
-- **[Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam):** Utilizado para produzir um vídeo com artistas de domínio público. O conteúdo do vídeo aborda a necessidade de Literacia Digital e cita o grupo Ciberidosos.
-- **[Zphisher](https://github.com/htr-tech/zphisher):** Utilizado para gerar páginas de phishing com captação de dados em tempo real.
-- **[Cloudflare Tunnel (Cloudflared)](https://github.com/cloudflare/cloudflared):** Utilizado para garantir o acesso à página gerada pelo Zphisher a partir de qualquer dispositivo, evitando problemas de localhost.
+As ferramentas que o grupo vai usar para as simulações estão abaixo, disponíveis em ### Materiais para Reutilização. 
 
 #### 5. Segurança Digital: Como se Defender de Golpes (20 minutos)
 
-Após a apresentação dos principais tipos de golpes, serão abordadas medidas práticas de prevenção e proteção no mundo virtual. Mostraremos um passo a passo do que pode ser feito caso a pessoa suspeite de que está sendo vítima de um golpe, incluindo a ativação da ferramenta Proteção ao CPF, o cadastro no Não Me Perturbe e o uso do Truecaller como filtro de chamadas.
+Após a apresentação dos principais tipos de golpes, serão abordadas medidas práticas de prevenção e proteção no mundo virtual. Mostraremos um passo a passo do que pode ser feito caso a pessoa suspeite de que está sendo vítima de um golpe, incluindo a ativação da ferramenta Proteção ao CPF, o cadastro e uso do Truecaller como filtro de chamadas.
 
 #### 6. Questionário Final (10 minutos)
 
@@ -94,7 +90,7 @@ Apesar de não ser necessariamente uma etapa, acreditamos que várias dúvidas p
 | 1. Questionário inicial | 5 min | Formulário impresso com 5 perguntas alternativas, entregue individualmente | Respondem o questionário | Formulário impresso, lápis ou caneta |
 | 2. Quebra-gelo | 10 min | Apresentação de cinco imagens reais e geradas por IA, com questionário impresso para indicar se cada imagem é real ou gerada | Observam, comentam e respondem o questionário | Slides, projetor, questionário impresso |
 | 3. Introdução teórica | 10 min | Conceitos básicos de cibersegurança e IA no cotidiano | Acompanham a explicação | Slides |
-| 4. Golpes na internet | 20 min | Deepfake, phishing, ligações e compras virtuais, com notícias, imagens, vídeos, casos reais e simulações | Acompanham as simulações e comentam | Slides, vídeos, ferramentas do GitHub (Deep Live Cam, Zphisher, Cloudflared) |
+| 4. Golpes na internet | 20 min | Deepfake, phishing, ligações e compras virtuais, com notícias, imagens, vídeos, casos reais e simulações | Acompanham as simulações e comentam | Slides, vídeos, ferramentas do GitHub (Zphisher e Cloudflared) |
 | 5. Segurança digital | 20 min | Medidas de prevenção e passo a passo em caso de suspeita de golpe | Acompanham e tiram dúvidas | Slides |
 | 6. Questionário final | 10 min | Mesmo questionário da etapa 1, para comparação | Respondem o questionário | Formulário impresso, lápis ou caneta |
 | 7. Coleta de feedback | 5 min | Relato das impressões sobre a oficina | Relatam suas impressões por áudio ou por escrito | Papel, lápis ou caneta |
@@ -132,11 +128,11 @@ Além disso, nossa apresentação possui muitas imagens, tanto elas quanto os sl
 | Imagens | Gerar imagens de IA | Ciberidosos | 08/10 | Concluída |
 | Quiz | Montar as perguntas | Ciberidosos | 22/10 | Concluída |
 | Contato | Decidir local(is) de aplicação | Ciberidosos | 22/10 | Concluída |
-| Deepfake | Gerar um vídeo utilizando ferramentas de Deepfake | Ciberidosos | 22/10 | Concluída |
-| Adição das novas ferramentas, Proteção ao CPF, Não Me Perturbe e Truecaller | Desenvolver um guia simples para ativá-los | Ciberidosos | 15/11 | Em andamento |
+| Adição das novas ferramentas, Proteção ao CPF e Truecaller | Desenvolver um guia simples para ativá-los | Ciberidosos | 15/11 | Concluída |
 
 ### Dependências Críticas
 
+- Agendamento dos locais de aplicação com o máximo de antecedência possível.
 - Confirmação do público-alvo.
 
 ## Materiais e Recursos
@@ -146,7 +142,7 @@ Além disso, nossa apresentação possui muitas imagens, tanto elas quanto os sl
 - Slides de apresentação
 - Imagens geradas por IA
 - Questionários inicial, final e do quebra-gelo
-- Slides com o passo a passo das ferramentas (Proteção ao CPF, Não Me Perturbe e Truecaller)
+- Slides com o passo a passo das ferramentas (Proteção ao CPF e Truecaller)
 - Slides impressos
 
 ### Recursos para a Aplicação
@@ -197,7 +193,7 @@ No fim da atividade, deixaremos um espaço para dúvidas e sugestões. Pediremos
 - **Data ou período:** 23/10/2026
 - **Local/contexto:** Associação Pró Bairro - Barão Geraldo
 - **Público atendido:** Idosos
-- **Número aproximado de participantes:** 12
+- **Número aproximado de participantes:** 13
 - **Duração efetiva:** 1 hora e 30 minutos
 
 ### O que Aconteceu e o que Aprendemos
@@ -233,14 +229,112 @@ Optamos por adicionar um questionário que será respondido no início e no fim 
 | --- | --- | --- |
 | Falta de medidas para aprimorar a análise | Adição de questionário inicial, final e durante o quebra-gelo | A análise dos dados ficará mais precisa e melhora o aspecto prático da oficina |
 | Redução do número de imagens do quebra-gelo | Imagens reduzindo de 8 para 5 | Melhora no dinamismo da atividade, criação de espaço para responder o questionário |
-| Observação de que este grupo recebe um volume de ligações suspeitas bem maior do que os demais públicos atendidos | Recomendação do cadastro no Não Me Perturbe e uso do Truecaller como filtro de chamadas | Bloqueio telefônico mais eficaz, reduzindo golpes e ligações indesejadas |
+| Observação de que este grupo recebe um volume de ligações suspeitas bem maior do que os demais públicos atendidos | Recomendação do cadastro e uso do Truecaller como filtro de chamadas | Bloqueio telefônico mais eficaz, reduzindo golpes e ligações indesejadas |
 | Possíveis problemas quanto a fraudes empresariais | Ativar a ferramenta gratuita Proteção ao CPF, do governo federal | Bloquear a abertura de empresas no CPF sem autorização, impedindo fraudes empresariais em nome dos participantes |
 
 ### Preparação da Segunda Aplicação
 
 - **Situação da segunda aplicação:** A segunda oficina seguirá a base da primeira, com as alterações descritas no Plano de Aprimoramento. O local já está definido (IMECC, sala 121) e a divulgação será feita pelos canais da UNICAMP.
-- **Pendências prioritárias:** Falta a adição dos slides informativos com os passo a passo para ativar algumas das funcionalidades que adicionamos na oficina, como a ferramenta Proteção ao CPF, a solicitação no Não Me Perturbe e o aplicativo do Truecaller.
+- **Pendências prioritárias:** Falta a adição dos slides informativos com os passo a passo para ativar algumas das funcionalidades que adicionamos na oficina, como a ferramenta Proteção ao CPF e o aplicativo do Truecaller.
 - **Como verificaremos as melhorias:** Através da adição do questionário inicial e final, além da adição de um durante o quebra-gelo.
+
+### Materiais para Reutilização
+
+
+| Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
+| --- | --- | --- | --- |
+| Anexo | Pasta para reunir todos os arquivos, facilitando a organização e uso destes | **[Anexo](https://drive.google.com/drive/folders/1Hk_Rgn0FofygqYGxOIa5H2Ia1H1Ad_Sa?hl=pt-br)** | - |
+| Apresentação | Demonstrar os dados, guiar o público-alvo e fornecer suporte visual para as falas do grupo | **[Apresentação](https://canva.link/xsalffbxy5df95g)** | Imprimir ao menos duas cópias, uma para ficar fisicamente no local e outra para auxiliar participantes |
+| Folder | Divulgar a oficina | **[Folder](https://canva.link/q5j83yezirulwkl)**  | Envio da imagem com antecedência para o responsável do local de aplicação, impressão de cópias se necessário |
+| Questionário inicial e final | Metrificar o conhecimento absorvido |**[Anexo](https://drive.google.com/drive/folders/1Hk_Rgn0FofygqYGxOIa5H2Ia1H1Ad_Sa?hl=pt-br)** | Imprimir uma cópia para cada participante confirmado, mais cinco cópias sobressalentes |
+| Zphisher | Necessário para gerar páginas de phishing com captação de dados em tempo real |**[Zphisher](https://github.com/htr-tech/zphisher)** | - |
+| Cloudflared |  Utilizado apenas para demonstração presencial, garante o acesso à página gerada pelo Zphisher a partir de qualquer dispositivo, evitando problemas de localhost. Abra uma nova aba no terminal e digite cloudflared tunnel --url https:SEU_IP:8080/ |**[Cloudflare Tunnel (Cloudflared)](https://github.com/cloudflare/cloudflared)** | - |
+
+## Segunda Aplicação — Registro e Resultados
+
+- **Data ou período:** 21/11/2026.
+- **Local/contexto:** Igreja do Nazareno, Rosolém - Hortolândia.
+- **Público atendido:** Idosos
+- **Número aproximado de participantes:** 6
+- **Duração efetiva:** 1 hora e 30 minutos
+
+Como observado pelo registro, houve uma alteração de data e local por problemas para divulgar a oficina. A segunda aplicação ocorreu bem; no entanto, como o agendamento foi realizado com pressa, houve menos participantes. A infraestrutura da igreja era boa e as imagens não precisaram ser utilizadas, apesar de as deixarmos disponíveis. Em contrapartida, por estarmos em um palco, a comunicação entre o grupo e os participantes foi levemente afetada.
+
+Assim como descrito nas alterações propostas na E4, um questionário inicial foi preenchido pelos participantes assim que chegavam e, ao final da oficina, o mesmo questionário foi aplicado novamente. Todos os conteúdos adicionados foram explicados sem acréscimo de tempo de apresentação, compensado pela otimização das outras partes.
+
+### Caracterização dos Participantes
+
+| Informação | Primeira aplicação | Segunda aplicação |
+| --- | ---: | ---: |
+| Inscritos (se houve inscrição) | 23 | - |
+| Participantes presentes | 13 | 6 |
+| Respostas válidas à avaliação | 12 | 6 |
+| Faixa etária / etapa escolar / perfil profissional, se pertinente | Idosos | Idosos |
+| Contexto do público (ex.: escola, programa, comunidade) | Associação Pró-Bairro | Igreja |
+
+Os inscritos da primeira aplicação foram obtidos pela lista de inscrição; na segunda, não houve inscrição prévia. Os participantes presentes foram obtidos por contagem no local, e as respostas válidas correspondem à quantidade de questionários finais preenchidos.
+
+Na primeira aplicação, dos 13 presentes, 12 responderam ao questionário final; portanto, os percentuais de avaliação referem-se a esses 12 respondentes. Na segunda, os 6 presentes responderam, de modo que presença e avaliação coincidem.
+
+### Evidências e Resultados da Avaliação
+
+> Retome os **objetivos e indicadores definidos no projeto**. Descreva quais instrumentos foram utilizados (quiz, formulário, observação, produção dos participantes, discussão guiada etc.), em que momento foram aplicados e o que cada um permite observar.
+>
+> Quando houver dados numéricos, informe contagens e denominadores, não apenas percentuais. Quando houver observações ou depoimentos, apresente uma síntese sem identificar participantes. **Satisfação com a atividade e aprendizagem são resultados diferentes**; não trate um como prova automática do outro.
+
+| Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
+| --- | --- | --- | --- |
+| `<Ex.: reconhecer mensagens suspeitas>` | `<Ex.: 5 situações no quiz final>` | `<Ex.: 14 de 18 acertaram ao menos 4>` | `<Ex.: não houve medida anterior comparável>` |
+| `<Ex.: participação na discussão>` | `<Ex.: registro de observação>` | `<Ex.: participantes justificaram escolhas>` | `<Ex.: observação não padronizada>` |
+
+> **Opcional — comparação antes/depois**, somente quando as medidas forem realmente comparáveis:
+
+| Indicador | Antes da atividade | Depois da atividade | Número de respostas comparáveis |
+| --- | ---: | ---: | ---: |
+| `<Ex.: respostas corretas a uma mesma questão>` | `<n/N ou %>` | `<n/N ou %>` | `<N>` |
+
+> Se houver gráficos, tabelas adicionais ou instrumentos completos, inclua links para arquivos organizados na pasta do projeto. Divulgue apenas **dados agregados ou adequadamente anonimizados**, respeitando consentimentos e eventuais restrições institucionais. Não é obrigatório realizar testes estatísticos.
+
+## Análise Comparativa das Duas Aplicações
+
+> Compare as aplicações com base nos objetivos e indicadores do projeto. Explique **o que mudou, por que mudou e o que os resultados permitem concluir**. Use números, observações, exemplos ou feedback quando disponíveis, indicando limitações e evitando afirmar impacto que não foi medido.
+>
+> Diferencie uma **mudança implementada** de uma **melhoria demonstrada**. Por exemplo, aumentar a fonte dos slides é uma alteração concreta; concluir que a compreensão melhorou exige alguma evidência compatível.
+
+| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
+| --- | --- | --- | --- | --- |
+| `<Ex.: clareza das instruções>` | `<Dificuldade observada>` | `<Instruções simplificadas>` | `<Observação ou resultado>` | `<O que é possível concluir>` |
+| `<Ex.: coleta de feedback>` | `<n respostas de N presentes>` | `<Formulário aplicado antes da saída>` | `<n respostas de N presentes>` | `<Interpretação e limites>` |
+
+### Resultados, Limitações e Lições Aprendidas
+
+> Retome os objetivos: quais parecem ter sido alcançados e com que evidências? Quais não puderam ser verificados? Quais limitações permaneceram? Considere, quando relevante, número de participantes, adesão à avaliação, mudanças no perfil do público, problemas técnicos, tempo disponível e ausência de medidas comparáveis.
+>
+> Inclua também aprendizados sobre planejamento, comunicação, trabalho em equipe e relação com o público. Uma atividade pode ter sido bem conduzida mesmo quando seus resultados foram limitados ou inconclusivos: o importante é **interpretar as evidências com rigor**.
+
+`<Síntese crítica dos resultados e aprendizados.>`
+
+## Continuidade e Possibilidades de Evolução
+
+***A oficina tem linha de continuidade e pode evoluir em vários aspectos, como simplificação da linguagem, demonstrações melhores, adição de outras dinâmicas rápidas, etc.***
+
+| Evidência ou dificuldade identificada | Melhoria futura sugerida | Prioridade / condição necessária | Como verificar se funcionou |
+| --- | --- | --- | --- |
+| Número baixo de participantes | Fazer um formulário com confirmação por telefone, acompanhamento interno e agendamento com antecedência | Prioridade alta | Comparar o número de participantes com o de inscritos |
+| Possível falta de locais para agendamento | Buscar locais próximo do início da disciplina, usar a planilha de rede de contatos da disciplina ou expandir o alcance da aplicação para cidades mais distantes | Prioridade alta | Dois locais marcados ou encaminhados antes do meio do semestre |
+| Dependência de montar as ferramentas ao vivo (Zphisher e Cloudflare Tunnel) | Documentar a página de phishing em um passo a passo, com capturas impressas de reserva, para a oficina funcionar mesmo sem montar tudo na hora | Prioridade média | Oficina aplicada sem depender da montagem ao vivo, usando os materiais gravados/impressos |
+
+### Recomendações e comentários
+
+Através do roteiro apresentado, junto dos slides, é possível ter uma noção rápida do assunto. Recomendamos o aprofundamento nas notícias e nos tópicos mencionados durante os slides, a fim de criar um repertório maior para responder possíveis dúvidas. É importante que o grupo se divida entre as seções, assim os membros podem fornecer um conteúdo melhor; ainda assim, é importante que um complemente o outro. Além disso, para aumentar a conexão com o público, é interessante usar ditados, como ***"Quando a esmola é demais, o santo desconfia"***, na seção de Compras Virtuais. Para gerar ainda mais proximidade, um dos membros pode dar as boas-vindas aos participantes, instruindo o preenchimento do questionário inicial. Essa cordialidade pode aproximar os indivíduos e tornar a oficina mais ativa e, consequentemente, mais proveitosa.
+
+O tempo de aplicação é um dos pontos-chave: os idosos, felizmente, são muito ativos em perguntas e relatos pessoais sobre o assunto. Sendo assim, otimizar o tempo da apresentação pode ser um caminho para aumentar a absorção do conteúdo, permitindo que mais dúvidas ou relatos sejam feitos.
+
+Caso seja possível, acreditamos que possa ser proveitoso disponibilizar um coffee break no local, após a oficina, mas é importante atentar-se a possíveis restrições alimentares do público-alvo.
+
+Garantam que o local agendado tem todas as características necessárias para a aplicação, como espaço, cadeiras e ventilação, para isso, uma visita dias antes é ideal. Além disso, chegar uma hora antes é recomendável para evitar atrasos e organizar o local para a aplicação da oficina.
+
+É importante que, para o quebra-gelo ou qualquer outra dinâmica, o conteúdo apresentado seja também impresso, para que os participantes tenham uma visualização melhor, resolvendo problemas de infraestrutura, como falta de luminosidade ideal, ou dificuldades físicas, como limitações de visão de algum participante.
 
 ## Referências
 
