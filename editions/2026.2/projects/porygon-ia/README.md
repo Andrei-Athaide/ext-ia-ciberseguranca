@@ -167,6 +167,9 @@ Nós não realizamos um formulário para coletar o Feedback dos alunos, então u
 - **Pendências prioritárias:** Falta confirmar a escola e o dia que iremos realizar a aplicação, e terminar os novos materiais que utilizaremos
 - **Como verificaremos as melhorias:** Será feita uma avaliação qualitativa para verificar se os problemas da primeira aplicação foram solucionados, e vamos utilizar o formulário para coletar o Feedback dos alunos
 
+### Conclusão
+A presente oficina, focada em Machine Learning e Inteligência Artificial, teve como proposta central difundir conceitos e práticas dessas áreas para estudantes do Ensino Médio. Desenvolvida ao longo deste semestre na disciplina de Extensão IA & Cibersegurança, a iniciativa passou por adaptações naturais durante sua aplicação (como exposições teóricas mais interativas para suscitar a curiosidade da turma e atividades cooperativas para o treinamento de modelos de ML), buscando oferecer uma formação acessível e relevante. A experiência impactou não apenas os estudantes participantes, mas também toda a equipe envolvida na concepção e execução do projeto. Por fim, deixa-se o convite para que futuras edições deem continuidade a essa abordagem, aprofundando os conhecimentos e projetos iniciados pelos alunos.
+
 ## Referências
 
 🔗 MMARTINS, Ramon Mayor; WANGENHEIM, Christiane Gresse von; RAUBER, Marcelo Fernando; HAUCK, Jean Carlo. Machine Learning for All!—Introducing Machine Learning in Middle and High School. International Journal of Artificial Intelligence in Education, v. 34, n. 2, p. 185-223, jun. 2024. DOI: 10.1007/s40593-022-00325-y. Disponível em: https://www.sciencedirect.com/science/article/pii/S1560429226002970. Acesso em: 30 nov. 2026.
