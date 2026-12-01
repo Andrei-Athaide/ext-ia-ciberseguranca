@@ -169,7 +169,7 @@ Nós não realizamos um formulário para coletar o Feedback dos alunos, então u
 
 ## Referências
 
-🔗 Machine Learning: https://www.sciencedirect.com/science/article/pii/S1560429226002970
+🔗 MMARTINS, Ramon Mayor; WANGENHEIM, Christiane Gresse von; RAUBER, Marcelo Fernando; HAUCK, Jean Carlo. Machine Learning for All!—Introducing Machine Learning in Middle and High School. International Journal of Artificial Intelligence in Education, v. 34, n. 2, p. 185-223, jun. 2024. DOI: 10.1007/s40593-022-00325-y. Disponível em: https://www.sciencedirect.com/science/article/pii/S1560429226002970. Acesso em: 30 nov. 2026.
 
 🔗 Google Teachable Machine: https://teachablemachine.withgoogle.com/
 
