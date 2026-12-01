@@ -159,7 +159,7 @@ Nós não realizamos um formulário para coletar o Feedback dos alunos, então u
 | --- | --- | --- |
 | Tempo de aplicação excedeu o esperado | Maior organização dos materiais que vamos utilizar | Diminuição do tempo para o algo mais próximo do esperado (2 horas) |
 | Divisão irregular dos grupos | Realizar um sorteio dos integrantes para os grupos | Os grupos terão o mesmo número de integrantes e não haverá uma distribuição por preferências entre alunos |
-| Pouca gerenciamento dos grupos durante as atividades |  Buscar uma organização para que cada um fique responsável por um acompanhamento mais individualizado de um número definido de grupos (2 no máximo) | ão haverá tantos problemas com envios, nomes escritos errados, e erros de manipulação dos programas utilizados na atividade por parte dos alunos |
+| Pouca gerenciamento dos grupos durante as atividades |  Buscar uma organização para que cada um fique responsável por um acompanhamento mais individualizado de um número definido de grupos (2 no máximo) | Não haverá tantos problemas com envios, nomes escritos errados, e erros de manipulação dos programas utilizados na atividade por parte dos alunos |
 
 ### Preparação da Segunda Aplicação
 
