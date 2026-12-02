@@ -49,7 +49,7 @@ O grupo vai entregar individualmente, sem necessariamente a oficina ter começad
 
 #### 2. "Quebra-gelo": Atividade de Motivação Inicial (10 minutos)
 
-Apresentaremos cinco slides com imagens geradas por inteligência artificial e imagens reais. Nosso objetivo é motivar a atividade e mostrar quão avançadas e próximas da realidade estão as imagens geradas artificialmente. Durante esta etapa, os participantes preencherão um questionário impresso indicando se cada imagem é real ou gerada por inteligência artificial.
+Apresentaremos cinco slides com imagens geradas por inteligência artificial. Nosso objetivo é motivar a atividade e mostrar quão avançadas e próximas da realidade estão as imagens geradas artificialmente. Durante esta etapa, os participantes preencherão um questionário impresso indicando se cada imagem é real ou gerada por inteligência artificial.
 
 #### 3. Introdução Teórica: Cibersegurança e Inteligência Artificial (10 minutos)
 
@@ -258,7 +258,7 @@ Optamos por adicionar um questionário que será respondido no início e no fim 
 - **Número aproximado de participantes:** 8
 - **Duração efetiva:** 1 hora e 30 minutos
 
-Como observado pelo registro, houve uma alteração de data e local por problemas para divulgar a oficina. A segunda aplicação ocorreu bem, no entanto, como o agendamento foi realizado com pressa, houve menos participantes. A infraestrutura da igreja era boa e as imagens não precisaram ser utilizadas, apesar de as deixarmos disponíveis. Em contrapartida, por estarmos em um palco, a comunicação entre o grupo e os participantes foi levemente afetada.
+Como observado pelo registro, houve uma alteração de data e local por problemas para divulgar a oficina. A segunda aplicação ocorreu bem, no entanto, como o agendamento foi realizado com pressa, houve menos participantes. A infraestrutura da igreja era boa e as imagens não precisaram ser utilizadas, apesar de as deixarmos disponíveis. Em contrapartida, por estarmos em um palco, há uma distância natural entre o grupo e os participantes, sendo assim, a comunicação foi levemente afetada.
 
 Assim como descrito nas alterações propostas na E4, um questionário inicial foi preenchido pelos participantes assim que chegavam e, ao final da oficina, o mesmo questionário foi aplicado novamente. Todos os conteúdos adicionados foram explicados sem acréscimo de tempo de apresentação, compensado pela otimização das outras partes.
 
@@ -278,7 +278,7 @@ Na primeira aplicação, dos 13 presentes, 12 responderam ao questionário final
 
 ### Evidências e Resultados da Avaliação
 
-Na segunda aplicação, a aprendizagem passou a ser medida por um questionário de 6 perguntas de múltipla escolha, aplicado de forma idêntica no início e no fim da oficina (gabarito: 1-B, 2-A, 3-D, 4-A, 5-B, 6-D). Os 8 participantes responderam às duas versões, o que permite uma comparação entre elas. A satisfação e o engajamento foram observados ao longo da atividade, e a percepção de segurança foi captada por uma pergunta final e pelos relatos orais. 
+Na segunda aplicação, a aprendizagem passou a ser medida por um questionário de 7 perguntas de múltipla escolha, aplicado de forma idêntica no início e no fim da oficina (gabarito: 1-B, 2-A, 3-D, 4-A, 5-B, 6-D). Os 8 participantes responderam às duas versões, o que permite uma comparação entre elas. A satisfação e o engajamento foram observados ao longo da atividade, e a percepção de segurança foi captada por uma pergunta final e pelos relatos orais. 
 
 | Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
 | --- | --- | --- | --- |
