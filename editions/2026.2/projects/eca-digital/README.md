@@ -198,6 +198,23 @@ Concluimos que a oficina foi muito bem sucedida em ensinar como o Machine Learni
 - **Pendências prioritárias:** `Não é uma certeza que conseguiremos aplicar a atividade no mesmo colégio devido à reta final de provas (já estamos procurando uma outra alternativa)`
 - **Como verificaremos as melhorias:** `Aplicaremos o mesmo formulário, porém dessa vez com mais rigor nas avaliações devido a uma grande quantidade de formulários não respondidos e buscaremos corrigir os problemas citados nos feedbacks da aplicação anterior`
 
+## Documentação Final da Atividade
+### Materiais para Reutilização
+ - **Roteiro da Oficina:** Slides utilizados tiveram o proposito de fornecer contexto ao tema. Na primeira entrega restrito a Inteligência Artificial, enquanto na segunda entrega, exploramos também Cibersegurança. O roteiro de apresentação consiste em iniciar com um debate mais geral sobre IA, e em seguida especificar para o funcionamento de sistemas de recomendação.
+- **Slides:** Apresentação de Inteligência Artificial, Sistemas de Recomendação e implicações com base em notícias e observações de fontes consultadas (jornais, agências governamentais). 
+- **Dinâmicas prática** Um próprio [sistema de recomendação de filmes](https://ex071-2026s2.streamlit.app/) (em uma escala bem menor do que o utilizado em grandes plataformas, mas com funcionamento suficiente para o propósito do projeto). 
+- **Avaliação:** Formulário aos participantes para que avaliem o que foi visto na oficina, e sugestões/feedbacks.
+- **Divulgação e logística:** Feita com participantes conhecidos, buscamos o público e fizemos apresentações a uma série de grupos. Também gravamos um vídeo para explicar a oficina e a dinâmica prática.
+- **Código ou protótipos:** [Arquivos-fonte](https://github.com/guialmeidajose/ext-ia-ciberseguranca/tree/main/editions/2026.2/projects/eca-digital/arquivos%20do%20projeto). O [link](https://ex071-2026s2.streamlit.app/) é suficiente para uma próxima aplicação. A hospedagem do programa é gratuita e foi suficiente para o nosso propósito devido à praticidade de não ser necessário realizar instalações manuais para a execução do programa. No entanto, apresenta algumas limitações como o limite de memória em uso, além de ser necessário recarregar o site caso não haja acessos por 24 horas seguidas (o que é resolvido selecionando a opção `Yes, get this app back up!`).
+
+| Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
+| --- | --- | --- | --- |
+| Slides | Roteiro da oficina, facilita na progressão do debate, e também no controle do tempo | pasta slide | Computador, visualizador de PDF, projetor |
+| Oficina Prática | Fornecer o link, explicar o sistema de recomendação de filmes utilizado, enfatizando a ocorrência de adaptação ao perfil de usuários (neste caso, participantes) | [oficina prática](https://ex071-2026s2.streamlit.app/) | acesso à internet, computadores ou smartphones |
+| Formulário | Avalia o que os participantes aprenderam durante a oficina, e solicita comentários/feedbacks. Realizado ao final da oficina | <Caminho/link> | Acesso a um equipamento com internet. |
+
+
+
 ## Referências
 
 -    `Cartilha de Segurança para Internet, autor CERT.br/NIC.br - https://cartilha.cert.br/`
