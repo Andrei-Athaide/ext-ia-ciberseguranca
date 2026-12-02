@@ -33,9 +33,9 @@ Oferecer conhecimentos básicos sobre Cibersegurança e Inteligência Artificial
 
 ### Objetivos Específicos
 
-- **Apresentar** conceitos básicos de Cibersegurança e Inteligência Artificial, identificando seus impactos e possíveis riscos no cotidiano,
-- **Incentivar** o público a questionar informações, identificar possíveis ameaças e buscar fontes confiáveis antes de tomar decisões na internet,
-- **Estabelecer** um protocolo básico de ações para prevenir e lidar com possíveis tentativas de golpe e fraude.
+- **Apresentar** conceitos básicos de Cibersegurança e Inteligência Artificial, identificando seus impactos e possíveis riscos no cotidiano
+- **Incentivar** o público a questionar informações, identificar possíveis ameaças e buscar fontes confiáveis antes de tomar decisões na internet
+- **Estabelecer** um protocolo básico de ações para prevenir e lidar com possíveis tentativas de golpe e fraude
 
 ## Experiência
 
@@ -59,10 +59,10 @@ Serão apresentados conceitos básicos de cibersegurança e inteligência artifi
 
 Faremos uma apresentação de golpes comuns:
 
-- Deepfake,
-- Phishing,
-- Ligações.
-- Compras virtuais,
+- Deepfake
+- Phishing
+- Ligações
+- Compras virtuais
 
 Mostraremos notícias, imagens ou vídeos e casos reais para tornar os conceitos mais palatáveis. Além disso, faremos simulações intercaladas com a explicação para mostrar como essas situações podem ocorrer.
 
