@@ -213,7 +213,56 @@ Concluimos que a oficina foi muito bem sucedida em ensinar como o Machine Learni
 | Oficina Prática | Fornecer o link, explicar o sistema de recomendação de filmes utilizado, enfatizando a ocorrência de adaptação ao perfil de usuários (neste caso, participantes) | [oficina prática](https://ex071-2026s2.streamlit.app/) | acesso à internet, computadores ou smartphones |
 | Formulário | Avalia o que os participantes aprenderam durante a oficina, e solicita comentários/feedbacks. Realizado ao final da oficina | <Caminho/link> | Acesso a um equipamento com internet. |
 
+## Segunda Aplicação — Registro e Resultados
 
+- **Data ou período:** `16/11/2026 - 23/11/2026`
+- **Local/contexto:** `Locais variados conforme as disponibilidades dos participantes`
+- **Público atendido:** `Adolescentes de 14 a 17 anos`
+- **Número aproximado de participantes:** `18 participantes ao longo das apresentações`
+- **Duração efetiva:** `40 minutos`
+
+### Caracterização dos Participantes
+
+Como infelizmente ocorreu um conflito de agenda entre a escola em que mantinhamos um diálogo após a primeira aplicação, optamos por buscar pessoas conhecidas de nós participantes e apresentar para pequenos grupos em diferentes sessões de nossas apresentações. Também gravamos um vídeo para compor nosso material, e pedimos aos participantes que compartilhassem os conteúdos que fornecemos.
+
+| Informação | Primeira aplicação | Segunda aplicação |
+| --- | ---: | ---: |
+| Inscritos (se houve inscrição) | `não disponível` | `não disponível` |
+| Participantes presentes | `<n>` | `<n>` |
+| Respostas válidas à avaliação | `<n>` | `<n>` |
+| Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do primeiro ano do Ensino Médio | Adolescentes do Ensino Médio |
+| Contexto do público (ex.: escola, programa, comunidade) | Alunos do Colégio Marista | Adolescentes do Convívio dos integrantes do grupo  |
+
+> **Exemplo de interpretação:** “Participaram 24 pessoas da segunda oficina; 18 responderam ao questionário final. Portanto, os percentuais de avaliação se referem a 18 respondentes, não aos 24 presentes.” Evite generalizar conclusões para quem não respondeu.
+
+### Evidências e Resultados da Avaliação
+
+> Retome os **objetivos e indicadores definidos no projeto**. Descreva quais instrumentos foram utilizados (quiz, formulário, observação, produção dos participantes, discussão guiada etc.), em que momento foram aplicados e o que cada um permite observar.
+>
+> Quando houver dados numéricos, informe contagens e denominadores, não apenas percentuais. Quando houver observações ou depoimentos, apresente uma síntese sem identificar participantes. **Satisfação com a atividade e aprendizagem são resultados diferentes**; não trate um como prova automática do outro.
+
+| Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
+| --- | --- | --- | --- |
+| Demonstrar ao público que são feitas recomendações de acordo com cada perfil de usuário | Oficina prática sobre sistemas de recomendação de filmes | Filmes recomendados de acordo com suas avaliações. Bom retorno dos participantes à oficina | No caso da segunda aplicação, por se tratar de grupos reduzidos, a diferença do contato entre os participantes foi notável quanto à repercusão entre eles durante a oficina.  |
+| Engajamento na oficina | Trazer temática de interesse da faixa etária, como filmes que o público adolescente tenham visto | Houve de fato um engajamento dos adolescentes por conta do interesse em filmes que seriam recomendados a eles | Nesse sentido, não houve limitação. |
+
+**Feedbacks obtidos**:
+
+
+
+## Análise Comparativa das Duas Aplicações
+
+| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
+| --- | --- | --- | --- | --- |
+| Estabilidade da oficina | O site não suportava alto número de acessos simultâneos. Na segunda turma da primeira aplicação, demonstramos em nossa própria máquina. | Otimizamos o programa desfazendo de bibliotecas mais pesadas que ocasionaram essa falha. | O programa menos pesado suportaria um maior numero de acessos simultâneos | Apesar de a falha já estar em radar antes da primeira aplicação, conseguimos resolver para a segunda aplicação |
+| Temática | Restrita à Inteligência Artificial | Conseguimos tratar sobre Cibersegurança de maneira que fizesse sentido na narrativa da apresentação | Tratamos inicialmente sobre Inteligência Artificial e Sistemas de recomendação, e posteriormente compartilhamos notícias de golpes que podem ser potencializados em alcance de redes sociais por meio de algoritmos de recomendação (anúncios) | A mudança foi muito produtiva para a oficina, pois com exemplos e implicações reais materializa um conceito que a primeira vista pode ser abstrato |
+| Apresentação | Em turma escolar | Não apresentamos em uma turma escolar como na primeira aplicação |Apresentamos para grupos de adolescentes que temos contato | Pela falta de datas devido aos calendários escolares e tempo curto entre as duas aplicações, tivemos que procurar pessoas dessa faixa etária para demonstrar o projeto de extensão |
+
+### Resultados, Limitações e Lições Aprendidas
+
+  Ao longo da disciplina, fizemos pesquisas sobre o tema para compartilhar durante a oficina. Inicialmente, tratariamos sobre cibersegurança para crianças, no entanto, conseguimos agendar uma apresentação apenas para turmas de Ensino Médio. Com a mudança de público, também decidimos mudar de tema, e optamos por apresentar uma oficina sobre INteligência Artificial. Um dos integrantes da equipe tinha um projeto prático sobre sistemas de recomendação de filmes, e pensando em conseguir maior engajamento dos adolescentes pelo interesse que essa faixa etária demonstra em cultura pop, redes sociais, e acesso à informação, avaliamos que fomos bem sucedidos ao notar interesse expontâneo pela oficina ofertada. 
+  
+ Na segunda aplicação, tivemos conflito de agendamento com a escola que iriamos ofertar por conta do calendário escolar. Para contornar o problema, buscamos o nosso público alvo para apresentar o nosso projeto. Sentimos muito a falta de interação entre os alunos, pois com grupos reduzidos, o contato entre os participantes foi notavelmente menor.
 
 ## Referências
 
