@@ -33,8 +33,8 @@ Oferecer conhecimentos básicos sobre Cibersegurança e Inteligência Artificial
 
 ### Objetivos Específicos
 
-- **Apresentar** conceitos básicos de Cibersegurança e Inteligência Artificial, identificando seus impactos e possíveis riscos no cotidiano;
-- **Incentivar** o público a questionar informações, identificar possíveis ameaças e buscar fontes confiáveis antes de tomar decisões na internet;
+- **Apresentar** conceitos básicos de Cibersegurança e Inteligência Artificial, identificando seus impactos e possíveis riscos no cotidiano,
+- **Incentivar** o público a questionar informações, identificar possíveis ameaças e buscar fontes confiáveis antes de tomar decisões na internet,
 - **Estabelecer** um protocolo básico de ações para prevenir e lidar com possíveis tentativas de golpe e fraude.
 
 ## Experiência
@@ -59,10 +59,10 @@ Serão apresentados conceitos básicos de cibersegurança e inteligência artifi
 
 Faremos uma apresentação de golpes comuns:
 
-- Deepfake;
-- Phishing;
+- Deepfake,
+- Phishing,
 - Ligações.
-- Compras virtuais;
+- Compras virtuais,
 
 Mostraremos notícias, imagens ou vídeos e casos reais para tornar os conceitos mais palatáveis. Além disso, faremos simulações intercaladas com a explicação para mostrar como essas situações podem ocorrer.
 
@@ -70,7 +70,7 @@ As ferramentas que o grupo vai usar para as simulações estão abaixo, disponí
 
 #### 5. Segurança Digital: Como se Defender de Golpes (20 minutos)
 
-Após a apresentação dos principais tipos de golpes, serão abordadas medidas práticas de prevenção e proteção no mundo virtual. Mostraremos um passo a passo do que pode ser feito caso a pessoa suspeite de que está sendo vítima de um golpe, incluindo a ativação da ferramenta Proteção ao CPF, o cadastro e uso do Truecaller como filtro de chamadas.
+Após a apresentação dos principais tipos de golpes, serão abordadas medidas práticas de prevenção e proteção no mundo virtual. Mostraremos um passo a passo do que pode ser feito caso a pessoa suspeite de que está sendo vítima de um golpe, incluindo a ativação da ferramenta Proteção ao CPF, o cadastro e uso do Truecaller como filtro de chamadas (opcional).
 
 #### 6. Questionário Final (10 minutos)
 
@@ -82,7 +82,7 @@ Assim que encerrarmos o conteúdo programado, disponibilizaremos um período par
 
 #### 8. Sessão para sanar dúvidas (10 minutos)
 
-Apesar de não ser necessariamente uma etapa, acreditamos que várias dúvidas podem surgir durante a oficina; por isso, este tempo está destinado a respondê-las.
+Apesar de não ser necessariamente uma etapa, acreditamos que várias dúvidas podem surgir durante a oficina, por isso, este tempo está destinado a respondê-las.
 
 
 | Etapa | Duração | Atividade | Participação do público | Recursos |
@@ -111,7 +111,7 @@ Apesar de não ser necessariamente uma etapa, acreditamos que várias dúvidas p
 
 A atividade está marcada para o dia 23/10/2026, na associação Pró-Bairro de Barão Geraldo, e a apresentação base também já está pronta. No entanto, ainda estamos buscando locais para oferecer a segunda oficina. Uma pasta no Google Drive foi criada para anexar os itens e conteúdos que serão usados na oficina, e pode ser acessada **[aqui](https://drive.google.com/drive/folders/1Hk_Rgn0FofygqYGxOIa5H2Ia1H1Ad_Sa?hl=pt-br)**.
 
-Além disso, nossa apresentação possui muitas imagens; tanto elas quanto os slides serão impressos para facilitar a visualização.
+Além disso, nossa apresentação possui muitas imagens, tanto elas quanto os slides serão impressos para facilitar a visualização.
 
 ### Alternativas e Contingências
 
@@ -200,7 +200,7 @@ No fim da atividade, deixaremos um espaço para dúvidas e sugestões. Pediremos
 
 A oficina atendeu aos objetivos e seguiu o roteiro planejado, abordando temas relacionados à segurança digital e à prevenção de golpes. A distribuição das cartilhas do CERT.br e o espaço aberto para dúvidas e relatos pessoais estimularam a participação do público, o nível de participação foi positivamente surpreendente para o grupo. Por outro lado, o quiz em grupo precisou ser descartado devido às limitações de tempo e espaço. Ainda assim, a adaptação do conteúdo permitiu concluir a oficina dentro do período previsto de 1 hora e 30 minutos.
 
-A média de 9,8 nas avaliações pós-oficina reforça a boa receptividade dos participantes. Apesar das condições climáticas desfavoráveis, mais da metade dos participantes confirmados compareceu à atividade.
+A média de 9,7 nas avaliações pós-oficina reforça a boa receptividade dos participantes. Apesar das condições climáticas desfavoráveis, mais da metade dos participantes confirmados compareceu à atividade.
 
 ## Evidências e Feedback
 
@@ -255,10 +255,10 @@ Optamos por adicionar um questionário que será respondido no início e no fim 
 - **Data ou período:** 21/11/2026.
 - **Local/contexto:** Igreja do Nazareno, Rosolém - Hortolândia.
 - **Público atendido:** Idosos
-- **Número aproximado de participantes:** 6
+- **Número aproximado de participantes:** 8
 - **Duração efetiva:** 1 hora e 30 minutos
 
-Como observado pelo registro, houve uma alteração de data e local por problemas para divulgar a oficina. A segunda aplicação ocorreu bem; no entanto, como o agendamento foi realizado com pressa, houve menos participantes. A infraestrutura da igreja era boa e as imagens não precisaram ser utilizadas, apesar de as deixarmos disponíveis. Em contrapartida, por estarmos em um palco, a comunicação entre o grupo e os participantes foi levemente afetada.
+Como observado pelo registro, houve uma alteração de data e local por problemas para divulgar a oficina. A segunda aplicação ocorreu bem, no entanto, como o agendamento foi realizado com pressa, houve menos participantes. A infraestrutura da igreja era boa e as imagens não precisaram ser utilizadas, apesar de as deixarmos disponíveis. Em contrapartida, por estarmos em um palco, a comunicação entre o grupo e os participantes foi levemente afetada.
 
 Assim como descrito nas alterações propostas na E4, um questionário inicial foi preenchido pelos participantes assim que chegavam e, ao final da oficina, o mesmo questionário foi aplicado novamente. Todos os conteúdos adicionados foram explicados sem acréscimo de tempo de apresentação, compensado pela otimização das outras partes.
 
@@ -267,52 +267,45 @@ Assim como descrito nas alterações propostas na E4, um questionário inicial f
 | Informação | Primeira aplicação | Segunda aplicação |
 | --- | ---: | ---: |
 | Inscritos (se houve inscrição) | 23 | - |
-| Participantes presentes | 13 | 6 |
-| Respostas válidas à avaliação | 12 | 6 |
+| Participantes presentes | 13 | 8 |
+| Respostas válidas à avaliação | 12 | 8 |
 | Faixa etária / etapa escolar / perfil profissional, se pertinente | Idosos | Idosos |
 | Contexto do público (ex.: escola, programa, comunidade) | Associação Pró-Bairro | Igreja |
 
-Os inscritos da primeira aplicação foram obtidos pela lista de inscrição; na segunda, não houve inscrição prévia. Os participantes presentes foram obtidos por contagem no local, e as respostas válidas correspondem à quantidade de questionários finais preenchidos.
+Os inscritos da primeira aplicação foram obtidos pela lista de inscrição, na segunda, não houve inscrição prévia. Os participantes presentes foram obtidos por contagem no local, e as respostas válidas correspondem à quantidade de questionários finais preenchidos.
 
-Na primeira aplicação, dos 13 presentes, 12 responderam ao questionário final; portanto, os percentuais de avaliação referem-se a esses 12 respondentes. Na segunda, os 6 presentes responderam, de modo que presença e avaliação coincidem.
+Na primeira aplicação, dos 13 presentes, 12 responderam ao questionário final, portanto, os percentuais de avaliação referem-se a esses 12 respondentes. Na segunda, os 8 presentes responderam, de modo que presença e avaliação coincidem.
 
 ### Evidências e Resultados da Avaliação
 
-> Retome os **objetivos e indicadores definidos no projeto**. Descreva quais instrumentos foram utilizados (quiz, formulário, observação, produção dos participantes, discussão guiada etc.), em que momento foram aplicados e o que cada um permite observar.
->
-> Quando houver dados numéricos, informe contagens e denominadores, não apenas percentuais. Quando houver observações ou depoimentos, apresente uma síntese sem identificar participantes. **Satisfação com a atividade e aprendizagem são resultados diferentes**; não trate um como prova automática do outro.
+Na segunda aplicação, a aprendizagem passou a ser medida por um questionário de 6 perguntas de múltipla escolha, aplicado de forma idêntica no início e no fim da oficina (gabarito: 1-B, 2-A, 3-D, 4-A, 5-B, 6-D). Os 8 participantes responderam às duas versões, o que permite uma comparação entre elas. A satisfação e o engajamento foram observados ao longo da atividade, e a percepção de segurança foi captada por uma pergunta final e pelos relatos orais. 
 
 | Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
 | --- | --- | --- | --- |
-| `<Ex.: reconhecer mensagens suspeitas>` | `<Ex.: 5 situações no quiz final>` | `<Ex.: 14 de 18 acertaram ao menos 4>` | `<Ex.: não houve medida anterior comparável>` |
-| `<Ex.: participação na discussão>` | `<Ex.: registro de observação>` | `<Ex.: participantes justificaram escolhas>` | `<Ex.: observação não padronizada>` |
+| Reconhecer golpes e situações de risco | Questionário igual no início e no fim | Total de acertos subiu de 32/48 (67%) para 45/48 (94%), quem acertou todas passou de 1/8 para 5/8 | Amostra pequena, sem grupo de comparação |
+| Evolução individual | Mesmo questionário, comparação antes/depois | 5 de 8 melhoraram a pontuação, 2 mantiveram e 1 já acertava tudo antes | Um participante deixou questões em branco no início, reduzindo a base de comparação |
+| Percepção de segurança ao usar a internet | Pergunta final e relatos orais | Respostas variaram, parte respondeu "Nada seguro" por senso crítico, entendendo que tudo na internet deve ser analisado | Item subjetivo, não é acerto ou erro e não deve ser lido como fracasso da oficina |
+| Engajamento | Observação durante a oficina | Participação ativa, com muitas perguntas e relatos pessoais | Observação não padronizada |
 
-> **Opcional — comparação antes/depois**, somente quando as medidas forem realmente comparáveis:
+**Comparação antes/depois:**
 
 | Indicador | Antes da atividade | Depois da atividade | Número de respostas comparáveis |
 | --- | ---: | ---: | ---: |
-| `<Ex.: respostas corretas a uma mesma questão>` | `<n/N ou %>` | `<n/N ou %>` | `<N>` |
-
-> Se houver gráficos, tabelas adicionais ou instrumentos completos, inclua links para arquivos organizados na pasta do projeto. Divulgue apenas **dados agregados ou adequadamente anonimizados**, respeitando consentimentos e eventuais restrições institucionais. Não é obrigatório realizar testes estatísticos.
+| Total de acertos no questionário | 32/48 (67%) | 45/48 (94%) | 8 |
+| Participantes que acertaram todas | 1/8 (13%) | 5/8 (63%) | 8 |
 
 ## Análise Comparativa das Duas Aplicações
 
-> Compare as aplicações com base nos objetivos e indicadores do projeto. Explique **o que mudou, por que mudou e o que os resultados permitem concluir**. Use números, observações, exemplos ou feedback quando disponíveis, indicando limitações e evitando afirmar impacto que não foi medido.
->
-> Diferencie uma **mudança implementada** de uma **melhoria demonstrada**. Por exemplo, aumentar a fonte dos slides é uma alteração concreta; concluir que a compreensão melhorou exige alguma evidência compatível.
-
 | Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
 | --- | --- | --- | --- | --- |
-| `<Ex.: clareza das instruções>` | `<Dificuldade observada>` | `<Instruções simplificadas>` | `<Observação ou resultado>` | `<O que é possível concluir>` |
-| `<Ex.: coleta de feedback>` | `<n respostas de N presentes>` | `<Formulário aplicado antes da saída>` | `<n respostas de N presentes>` | `<Interpretação e limites>` |
+| Metrificação | Falta de um modelo de análise de aprendizagem, o quiz em grupo foi descartado por tempo e espaço | Adição de questionário inicial e final iguais | Acertos subiram de 32/48 (67%) para 45/48 (94%), quem gabaritou passou de 1/8 para 5/8 | Passou a existir medida comparável e há indício de aprendizagem |
+| Conteúdo e ferramentas de proteção | Sem orientação sobre bloqueio de CNPJ no CPF nem sobre filtro de chamadas | Inclusão do passo a passo impresso da Proteção ao CPF (bloqueio de abertura de CNPJ) e do Truecaller (filtro de chamadas) | Conteúdos explicados e distribuídos impressos, sem acréscimo de tempo, compensado pela otimização das demais etapas | É possível ampliar o conteúdo sem estourar 1h30 |
 
 ### Resultados, Limitações e Lições Aprendidas
 
-> Retome os objetivos: quais parecem ter sido alcançados e com que evidências? Quais não puderam ser verificados? Quais limitações permaneceram? Considere, quando relevante, número de participantes, adesão à avaliação, mudanças no perfil do público, problemas técnicos, tempo disponível e ausência de medidas comparáveis.
->
-> Inclua também aprendizados sobre planejamento, comunicação, trabalho em equipe e relação com o público. Uma atividade pode ter sido bem conduzida mesmo quando seus resultados foram limitados ou inconclusivos: o importante é **interpretar as evidências com rigor**.
+Acreditamos que todos os nossos objetivos, apresentar conceitos básicos de cibersegurança e inteligência artificial, gerar senso crítico para situações diversas da internet e estabelecer um protocolo de ação para suspeitas de golpe, foram todos satisfeitos. 
 
-`<Síntese crítica dos resultados e aprendizados.>`
+Tanto na primeira quanto na segunda aplicação, observamos uma compreensão evidente do conteúdo. Na primeira através da conversa no fim da oficina, enquanto na segunda os dados estão metrificados através do questionário. No entanto, não há uma verificação estatística de aprendizagem entre as duas aplicações, pois o quiz foi descartado em razão do tempo previsto da oficina, que ultrapassaria o previsto. 
 
 ## Continuidade e Possibilidades de Evolução
 
@@ -326,7 +319,7 @@ Na primeira aplicação, dos 13 presentes, 12 responderam ao questionário final
 
 ### Recomendações e comentários
 
-Através do roteiro apresentado, junto dos slides, é possível ter uma noção rápida do assunto. Recomendamos o aprofundamento nas notícias e nos tópicos mencionados durante os slides, a fim de criar um repertório maior para responder possíveis dúvidas. É importante que o grupo se divida entre as seções, assim os membros podem fornecer um conteúdo melhor; ainda assim, é importante que um complemente o outro. Além disso, para aumentar a conexão com o público, é interessante usar ditados, como ***"Quando a esmola é demais, o santo desconfia"***, na seção de Compras Virtuais. Para gerar ainda mais proximidade, um dos membros pode dar as boas-vindas aos participantes, instruindo o preenchimento do questionário inicial. Essa cordialidade pode aproximar os indivíduos e tornar a oficina mais ativa e, consequentemente, mais proveitosa.
+Através do roteiro apresentado, junto dos slides, é possível ter uma noção rápida do assunto. Recomendamos o aprofundamento nas notícias e nos tópicos mencionados durante os slides, a fim de criar um repertório maior para responder possíveis dúvidas. É importante que o grupo se divida entre as seções, assim os membros podem fornecer um conteúdo melhor, ainda assim, é importante que um complemente o outro. Além disso, para aumentar a conexão com o público, é interessante usar ditados, como ***"Quando a esmola é demais, o santo desconfia"***, na seção de Compras Virtuais. Para gerar ainda mais proximidade, um dos membros pode dar as boas-vindas aos participantes, instruindo o preenchimento do questionário inicial. Essa cordialidade pode aproximar os indivíduos e tornar a oficina mais ativa e, consequentemente, mais proveitosa.
 
 O tempo de aplicação é um dos pontos-chave: os idosos, felizmente, são muito ativos em perguntas e relatos pessoais sobre o assunto. Sendo assim, otimizar o tempo da apresentação pode ser um caminho para aumentar a absorção do conteúdo, permitindo que mais dúvidas ou relatos sejam feitos.
 
@@ -334,11 +327,11 @@ Caso seja possível, acreditamos que possa ser proveitoso disponibilizar um coff
 
 Garantam que o local agendado tem todas as características necessárias para a aplicação, como espaço, cadeiras e ventilação, para isso, uma visita dias antes é ideal. Além disso, chegar uma hora antes é recomendável para evitar atrasos e organizar o local para a aplicação da oficina.
 
-É importante que, para o quebra-gelo ou qualquer outra dinâmica, o conteúdo apresentado seja também impresso, para que os participantes tenham uma visualização melhor, resolvendo problemas de infraestrutura, como falta de luminosidade ideal, ou dificuldades físicas, como limitações de visão de algum participante.
+É importante que, para o quebra-gelo ou qualquer outra dinâmica, o conteúdo apresentado seja também impresso, para que os participantes tenham uma visualização melhor, resolvendo problemas de infraestrutura, como falta de luminosidade ideal, ou dificuldades físicas, como limitações de visão de algum participante. Os fascículos da CERT.br se mostraram extremamente valiosos para os participantes, alguns pediram cópias para levarem para familiares, considerem cópias extras em relação ao número de inscritos.
 
 ## Referências
 
-- LOPES, Thaynara Ferreira; ALMEIDA, Paulo César de; RIBEIRO, Aridiane Alves; OKUNO, Meiry Fernanda Pinto. *Trends and factors associated with cyber fraud among older adults: a decade of administrative data in Brazil*. Frontiers in Public Health, 2026. Disponível em: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13414271/)
+- LOPES, Thaynara Ferreira, ALMEIDA, Paulo César de, RIBEIRO, Aridiane Alves, OKUNO, Meiry Fernanda Pinto. *Trends and factors associated with cyber fraud among older adults: a decade of administrative data in Brazil*. Frontiers in Public Health, 2026. Disponível em: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13414271/)
 - IBGE. *Em 5 anos, uso da internet no Brasil acelera e chega a 69% entre os idosos, diz IBGE*. G1, 2025. Disponível em: [G1](https://g1.globo.com/tecnologia/noticia/2025/07/24/em-5-anos-uso-da-internet-no-brasil-acelera-e-chega-a-69percent-entre-os-idosos-diz-ibge.ghtml)
 - MINISTÉRIO PÚBLICO DO ESTADO DE MATO GROSSO. *Fraudes digitais contra idosos disparam e desafiam estratégias de TI*. 2026. Disponível em: [MPMT](https://www.mpmt.mp.br/conteudo/1217/172311/fraudes-digitais-contra-idosos-disparam-e-desafiam-estrategias-de-ti)
 - CERT.br. *Cartilha de Segurança para Internet*. São Paulo: NIC.br. Disponível em: [CERT.br](https://cartilha.cert.br/)
