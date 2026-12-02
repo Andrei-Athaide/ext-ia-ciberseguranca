@@ -227,7 +227,7 @@ Como infelizmente ocorreu um conflito de agenda entre a escola em que mantinhamo
 
 | Informação | Primeira aplicação | Segunda aplicação |
 | --- | ---: | ---: |
-| Inscritos (se houve inscrição) | `não disponível` | `não disponível` |
+| Inscritos (se houve inscrição) | `Não houve inscrição` | `Não houve inscrição` |
 | Participantes presentes | `<n>` | `<n>` |
 | Respostas válidas à avaliação | `<n>` | `<n>` |
 | Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do primeiro ano do Ensino Médio | Adolescentes do Ensino Médio |
