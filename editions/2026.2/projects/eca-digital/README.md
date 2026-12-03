@@ -229,7 +229,7 @@ Como infelizmente ocorreu um conflito de agenda entre a escola em que mantinhamo
 | Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do primeiro ano do Ensino Médio | Adolescentes do Ensino Médio |
 | Contexto do público (ex.: escola, programa, comunidade) | Alunos do Colégio Marista | Adolescentes do Convívio dos integrantes do grupo  |
 
-> **Observação:** Participaram 18 pessoas ao longo do conjunto de 7 aplicações que realizamos no período para grupos menores. Houveram aplicações que nem todos os membros estiveram presentes. Esta decisão de realizar série de aplicações foi feita em decorrencia de impossibilidade de encontrar uma nova escola a tempo do final da disciplina.
+> **Observação:** Participaram 18 pessoas ao longo do conjunto de 6 aplicações que realizamos no período para grupos menores. Houveram aplicações que nem todos os membros estiveram presentes. Esta decisão de realizar série de aplicações foi feita em decorrencia de impossibilidade de encontrar uma nova escola a tempo do final da disciplina.
 
 Material gravado para exposição teórica e prática da oficina:
 
@@ -287,3 +287,5 @@ Um dos feedbacks obtidos nessa segunda aplicação seria de como lidar com essas
 -   `NG, Andrew. Unsupervised Learning, Recommenders, Popularity Matching. Machine Learning Specialization. DeepLearning.AI; Stanford University. Disponível na plataforma Coursera. Acesso em: set. 2026.`
   
 -   `SABIÁ: inteligência artificial à brasileira. Apresentação: Bruno Franchi, Luana Vicentin e Amira Dergham. Campinas: BI0S (Brazilian Institute of Data Science)/Unicamp, 2024-. Podcast. Disponível em: Spotify. Acesso em: 16 out. 2026.`
+  
+-   `J. Murel e E. Kavlakoglu, "O que é filtragem colaborativa?", IBM, 21 mar. 2024. [Online]. Disponível em: https://www.ibm.com/br-pt/think/topics/collaborative-filtering. [Acesso em: 1 dez. 2026].`
