@@ -166,11 +166,10 @@
 
 #### Imagens da primeira apresentação
 
-![Primeira Oficina](./imagens/e1_0.png)
-> Apresentação em sala da aula.
 
-![Primeira Oficina](./imagens/e1_1.png)
-> Apresentação em sala da aula.
+| | |
+| :---: | :---: |
+| ![Foto 1](./imagens/e1_0.jpg) | ![Foto 2](./imagens/e1_1.jpg) |
 
 ### Evidências e Feedback
 
@@ -255,6 +254,13 @@ Material gravado para exposição teórica e prática da oficina:
 | --- | --- | --- | --- |
 | Demonstrar ao público que são feitas recomendações de acordo com cada perfil de usuário | Oficina prática sobre sistemas de recomendação de filmes | Filmes recomendados de acordo com suas avaliações. Bom retorno dos participantes à oficina | Um dos feedbacks obtidos na segunda aplicação foi de como agir diante do tipo de conteúdo que é recomendado ao perfil específico. Acreditamos que a oficina foi útil para informar aos participantes como publicações são direcionadas aos perfis, talvez pudessemos estudar com maior rigor em como lidar com esse fenômeno. |
 | Engajamento na oficina | Trazer temática de interesse da faixa etária, como filmes que o público adolescente tenham visto | Houve de fato um engajamento dos adolescentes por conta do interesse em filmes que seriam recomendados a eles |  No caso da segunda aplicação, por se tratar de grupos reduzidos, a diferença do contato entre os participantes foi notável quanto à repercusão entre eles durante a oficina |
+
+#### Imagens da segunda apresentação
+
+
+| | |
+| :---: | :---: |
+| ![Foto 1](./imagens/e2_0.jpg) | ![Foto 2](./imagens/e2_1.jpg) |
 
 **Feedbacks obtidos**:
 
