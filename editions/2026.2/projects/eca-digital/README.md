@@ -163,6 +163,15 @@
 ![Site inativo](./imagens/inatividade.png)
 >Imagem do site após um periodo de inatividade. Para esta ocorrência, selecione a opção: `Yes, get this app back up!` e aguarde o retorno.
 
+
+#### Imagens da primeira apresentação
+
+![Primeira Oficina](./imagens/e1_0.png)
+> Apresentação em sala da aula.
+
+![Primeira Oficina](./imagens/e1_1.png)
+> Apresentação em sala da aula.
+
 ### Evidências e Feedback
 
 > Apresente os principais resultados obtidos com os instrumentos previstos anteriormente, como respostas, observações, produções dos participantes ou feedback. Quando possível, informe quantas pessoas responderam. Diferencie observações, opiniões e conclusões; registre limitações da coleta. Não publique respostas identificáveis ou imagens sem autorização.
