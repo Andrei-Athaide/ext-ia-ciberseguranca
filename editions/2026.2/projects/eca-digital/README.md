@@ -206,7 +206,7 @@ Concluimos que a oficina foi muito bem sucedida em ensinar como o Machine Learni
 | Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
 | --- | --- | --- | --- |
 | Slides | Roteiro da oficina, facilita na progressão do debate, e também no controle do tempo | pasta slide | Computador, visualizador de PDF, projetor |
-| Oficina Prática | Fornecer o link, explicar o sistema de recomendação de filmes utilizado, enfatizando a ocorrência de adaptação ao perfil de usuários (neste caso, participantes) | [oficina prática](https://ex071-2026s2.streamlit.app/) | acesso à internet, computadores ou smartphones |
+| Oficina Prática | Fornecer o link, explicar o sistema de recomendação de filmes utilizado, enfatizando a ocorrência de adaptação ao perfil de usuários (neste caso, participantes) | [Oficina prática](https://ex071-2026s2.streamlit.app/) | acesso à internet, computadores ou smartphones |
 | Formulário | Avalia o que os participantes aprenderam durante a oficina, e solicita comentários/feedbacks. Realizado ao final da oficina | <Caminho/link> | Acesso a um equipamento com internet. |
 
 ## Segunda Aplicação — Registro e Resultados
