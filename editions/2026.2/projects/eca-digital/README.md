@@ -102,10 +102,6 @@
 
 ### Recursos para a Aplicação
 
-> Considere equipamentos, infraestrutura, software, conexão à Internet,
-> impressão, acessibilidade e outros recursos necessários no dia da
-> atividade.
-
 -   Internet
 -   Computador
 -   Projetor
