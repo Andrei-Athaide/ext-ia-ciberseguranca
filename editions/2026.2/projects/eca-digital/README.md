@@ -229,14 +229,20 @@ Como infelizmente ocorreu um conflito de agenda entre a escola em que mantinhamo
 | Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do primeiro ano do Ensino Médio | Adolescentes do Ensino Médio |
 | Contexto do público (ex.: escola, programa, comunidade) | Alunos do Colégio Marista | Adolescentes do Convívio dos integrantes do grupo  |
 
-> **Exemplo de interpretação:** “Participaram 24 pessoas da segunda oficina; 18 responderam ao questionário final. Portanto, os percentuais de avaliação se referem a 18 respondentes, não aos 24 presentes.” Evite generalizar conclusões para quem não respondeu.
+> **Observação:** Participaram 18 pessoas ao longo do conjunto de 7 aplicações que realizamos no período para grupos menores. Houveram aplicações que nem todos os membros estiveram presentes. Esta decisão de realizar série de aplicações foi feita em decorrencia de impossibilidade de encontrar uma nova escola a tempo do final da disciplina.
+
+Material gravado para exposição teórica e prática da oficina:
+
+[![Assista ao vídeo](https://img.youtube.com/vi/EkFrdaGuYX4/0.jpg)](https://www.youtube.com/watch?v=EkFrdaGuYX4)
 
 ### Evidências e Resultados da Avaliação
 
+
+
 | Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
 | --- | --- | --- | --- |
-| Demonstrar ao público que são feitas recomendações de acordo com cada perfil de usuário | Oficina prática sobre sistemas de recomendação de filmes | Filmes recomendados de acordo com suas avaliações. Bom retorno dos participantes à oficina | No caso da segunda aplicação, por se tratar de grupos reduzidos, a diferença do contato entre os participantes foi notável quanto à repercusão entre eles durante a oficina.  |
-| Engajamento na oficina | Trazer temática de interesse da faixa etária, como filmes que o público adolescente tenham visto | Houve de fato um engajamento dos adolescentes por conta do interesse em filmes que seriam recomendados a eles | Nesse sentido, não houve limitação. |
+| Demonstrar ao público que são feitas recomendações de acordo com cada perfil de usuário | Oficina prática sobre sistemas de recomendação de filmes | Filmes recomendados de acordo com suas avaliações. Bom retorno dos participantes à oficina | Um dos feedbacks obtidos na segunda aplicação foi de como agir diante do tipo de conteúdo que é recomendado ao perfil específico. Acreditamos que a oficina foi útil para informar aos participantes como publicações são direcionadas aos perfis, talvez pudessemos estudar com maior rigor em como lidar com esse fenômeno. |
+| Engajamento na oficina | Trazer temática de interesse da faixa etária, como filmes que o público adolescente tenham visto | Houve de fato um engajamento dos adolescentes por conta do interesse em filmes que seriam recomendados a eles |  No caso da segunda aplicação, por se tratar de grupos reduzidos, a diferença do contato entre os participantes foi notável quanto à repercusão entre eles durante a oficina |
 
 **Feedbacks obtidos**:
 
