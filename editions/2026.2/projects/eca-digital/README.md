@@ -246,9 +246,23 @@ Material gravado para exposição teórica e prática da oficina:
 
 **Feedbacks obtidos**:
 
+Coleta de Dados por [formulário](https://docs.google.com/forms/d/1UCujX9F5nn4UAjjGUT6sMQXsoHHyHXd4ri7toER9cKU/edit?ts=6b106dfb#responses):
 
+Avaliação do participante sobre o entendimento do tema antes da oficina:
 
+![Primeira pergunta](./imagens/f2_antes.png)
 
+Avaliação do participante sobre o entendimento do tema após a oficina:
+
+![Segunda pergunta](./imagens/f2_depois.png)
+
+Feedback/Comentario sobre a oficina:
+
+![Terceira pergunta](./imagens/comentarios.png)
+
+Avaliamos que conseguimos apresentar aos participantes uma discussão produtiva sobre recomendação de conteúdos em redes sociais a julgar pelas respostas do entendimento dos participantes sobre o tema antes e depois da aplicação. Tratamos sobre implicações de sistemas de recomendação ao final da palestra, abordando fenômenos como câmaras de eco, em que usuários recebem conteúdos de fácil assimilação ao seu perfil e gostos, e como anúncios falsos podem ser potencializados trazendo notícias como exemplo.
+
+Um dos feedbacks obtidos nessa segunda aplicação seria de como lidar com essas implicações, e acreditamos que necessitariamos de um esforço de pesquisa para fornecer uma resposta objetiva a essa pergunta. Mas ficamos satisfeitos de levantar discussão sobre um tema de tamanha relevância a um público que tem amplo contato com as redes sociais.
 
 ## Análise Comparativa das Duas Aplicações
 
