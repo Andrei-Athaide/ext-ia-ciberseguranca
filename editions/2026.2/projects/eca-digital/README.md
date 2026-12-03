@@ -224,8 +224,8 @@ Como infelizmente ocorreu um conflito de agenda entre a escola em que mantinhamo
 | Informação | Primeira aplicação | Segunda aplicação |
 | --- | ---: | ---: |
 | Inscritos (se houve inscrição) | `Não houve inscrição` | `Não houve inscrição` |
-| Participantes presentes | 40 | `<n>` |
-| Respostas válidas à avaliação | 16 | `<n>` |
+| Participantes presentes | 40 | 18 |
+| Respostas válidas à avaliação | 16 | 15 |
 | Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do primeiro ano do Ensino Médio | Adolescentes do Ensino Médio |
 | Contexto do público (ex.: escola, programa, comunidade) | Alunos do Colégio Marista | Adolescentes do Convívio dos integrantes do grupo  |
 
