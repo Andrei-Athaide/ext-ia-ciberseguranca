@@ -229,7 +229,7 @@ Como infelizmente ocorreu um conflito de agenda entre a escola em que mantinhamo
 | Inscritos (se houve inscrição) | `Não houve inscrição` | `Não houve inscrição` |
 | Participantes presentes | 40 | 18 |
 | Respostas válidas à avaliação | 16 | 15 |
-| Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do primeiro ano do Ensino Médio | Adolescentes do Ensino Médio |
+| Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do segundo ano do Ensino Médio | Adolescentes do Ensino Médio |
 | Contexto do público (ex.: escola, programa, comunidade) | Alunos do Colégio Marista | Adolescentes do Convívio dos integrantes do grupo  |
 
 > **Observação:** Participaram 18 pessoas ao longo do conjunto de 6 aplicações que realizamos no período para grupos menores. Houveram aplicações que nem todos os membros estiveram presentes. Esta decisão de realizar série de aplicações foi feita em decorrencia de impossibilidade de encontrar uma nova escola a tempo do final da disciplina.
