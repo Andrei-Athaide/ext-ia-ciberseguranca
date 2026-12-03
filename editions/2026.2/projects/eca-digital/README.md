@@ -47,11 +47,10 @@
 
  Etapa       | Duração  | Atividade       | Participação do público | Recursos    |
 | --- | --- | --- | --- | --- |
-| Recepção e Provocação | 5 min     | O organizador recebe os alunos e apresenta a eles um formulário com a seguinte pergunta: *"Qual nota você daria para determinado filme?"*. Em seguida, os alunos respondem anonimamente o formulário avaliando alguns filmes com base em seus gostos pessoais. | Os alunos refletem o questionamento: *"Quais filmes eu gostaria com base nos minhas avaliações?"* | Formulário (Google Forms ou impressão), celulares ou papel e caneta |
-| Coleta de Dados  | 5 min     | Explicação de que os dados coletados serão inseridos num modelo simples de Machine Learning que retorna notas prováveis para outros filmes ainda não avaliados por cada aluno, prevendo preferências a partir dos padrões encontrados nas respostas da turma. | Telão, slides e computador |
-| Classificação | 15 min     | O organizador projeta no telão algumas dessas previsões e compara com a nota  real que o aluno daria, mostrando como o modelo acerta (ou erra) ao "adivinhar" o gosto de alguém só a partir de poucas respostas. | A partir disso, é explicado como esse mesmo princípio está por trás das recomendações de plataformas como Netflix, Spotify e Youtube. | Telão, computador, planilha |
-| Debate Ético     | 7 min     | Na sequência, a equipe se direciona para o lado sensível dessa tecnologia, conduzindo a discussão: "Como seus dados podem ser usados de maneira não adequada?" | Os alunos participam do debate, expõem opiniões, discordam e refletem sobre ética, privacidade e proteção.   | Telão, slides com perguntas, espaço para debate.   |
-| Encerramento | 5 min     | A oficina se encerra com uma discussão ética, provocada pela pergunta: “Você é o cliente ou o produto?”. O objetivo é levar os alunos a refletirem sobre o valor dos próprios dados, os limites entre personalização e exposição, e a importância de uma postura crítica diante das tecnologias que preveem e moldam seus gostos. | Telão     |
+| Abertura e Teoria | 10 min     | O organizador recebe os alunos e introduz o conceito de Machine Learning de forma teórica e acessível, explicando como as máquinas aprendem a partir de padrões de dados. Em seguida, apresenta a dinâmica: eles avaliarão filmes para testar o modelo.  | Os alunos ouvem a explicação e se preparam para a atividade prática. | Telão, slides, celulares |
+| Avaliação dos Filmes (Prática)  | 15 min     | Os alunos acessam a plataforma e começam atribuindo notas de 1 a 5 para filmes que já conhecem. O organizador recolhe as respostas para inseri-las no modelo. (ou poderão realizar o próprio teste no celular) | Os alunos avaliam os filmes com base em seus gostos pessoais. | Telão, celular e plataforma |
+| Demonstração e Recomendação | 10 min     | O organizador insere as notas no modelo e projeta no telão como a máquina cruza os dados e gera recomendações de novos filmes. O modelo mostra que é capaz de prever o gosto dos alunos com base nas avaliações iniciais. | Os alunos reagem às recomendações, percebendo como a IA usou os dados deles para fazer as previsões | Telão, celular, plataforma |
+| Encerramento Focado no Enem (Gemini Notebook) | 10 min     | A oficina encerra apresentando o Gemini Notebook. Mostra-se como a IA (que aprende com dados) pode ser uma aliada prática nos estudos, resumindo PDFs e criando quizzes para o Enem e vestibulares, sem esquecer de alertar sobre não inserir dados sensíveis na ferramenta. | Os alunos acompanham a demonstração e tiram dúvidas sobre como usar a ferramenta para estudar.  | Telão, computador com internet e Gemini Notebook.  |
 
 **Duração total estimada:** 45 minutos.
 
@@ -62,7 +61,7 @@
 -   **Público previsto:**
     `Alunos de 16 e 17 anos, matriculados no Ensino Médio.`
 -   **Contexto de aplicação:**
-    `Escola de Ensino Médio (a instituição parceira ainda está em negociação). A atividade será realizada em sala de aula ou auditório, com o telão como ferramenta central.`
+    `Escola de Ensino Médio (Colégio Marista Arquidiocesano). A atividade será realizada em sala de aula, com o telão como ferramenta central.`
 -   **Número estimado de participantes:** `80 alunos (2 turmas)
 -   **Período previsto:** `22 de Outubro`
 
@@ -77,19 +76,12 @@
 
 | Entregável/Resultado  | Tarefa      | Responsável(is)        | Prazo       | Situação    |
 | --- | --- | --- | --- | --- |
-| Articulação com a escola | Entrar em contato com o setor responsável da escola  | Wan, Eduardo    | 8/10        | em andamento  |
-| Dinamica    | Programação e roteirização da oficina | Julia, Wan       | 8/10        | em andamento          |
-| Parte técnica (modelo, e softwares testados)      | Programação dos modelos que serão utilizados | Guilherme, Matheus  | 8/10        | não iniciada   |
-| Teste piloto     | Aplicar a oficina, coletar e ampliar a base de dados para aperfeiçoar  |Wan, Julia, Eduardo, Matheus e Guilherme        | 12/10       | não iniciada   |
+| Articulação com a escola | Entrar em contato com o setor responsável da escola  | Wan, Eduardo    | 8/10        | finalizado  |
+| Dinamica    | Programação e roteirização da oficina | Julia, Wan       | 8/10        | finalizado        |
+| Parte técnica (modelo, e softwares testados)      | Programação dos modelos que serão utilizados | Guilherme, Matheus  | 8/10        | finalizado   |
+| Teste piloto     | Aplicar a oficina, coletar e ampliar a base de dados para aperfeiçoar  |Wan, Julia, Eduardo, Matheus e Guilherme        | 12/10       | finalizado   |
 
 ### Dependências Críticas
-
-> Destaque apenas as dependências que podem determinar ou bloquear o
-> andamento do projeto.
->
-> Exemplos: confirmação do público antes da divulgação; finalização do
-> jogo antes do teste; definição do local antes de verificar os
-> equipamentos disponíveis.
 
 -   Confirmação do público e escola antes de definir o tema e o formato
     da oficina
@@ -104,31 +96,20 @@
 
 ### Materiais a Desenvolver
 
-> Liste os materiais que precisam ser produzidos pelo grupo. Quando já
-> existirem, inclua links ou caminhos para os arquivos correspondentes.
->
-> Sempre que possível, mantenha os materiais produzidos dentro da pasta
-> do projeto. Materiais mantidos em plataformas externas podem ser
-> referenciados por links.
-
 -   Modelo de machine learning
--   Chatbot (opcional)
+-   Gemini Notebook
 -   Infograficos ao vivo (opcional)
 
 ### Recursos para a Aplicação
 
-> Considere equipamentos, infraestrutura, software, conexão à Internet,
-> impressão, acessibilidade e outros recursos necessários no dia da
-> atividade.
-
 -   Internet
+-   Computador
 -   Projetor
 -   Celulares (opcional)
 
 ### Testes Necessários
--   Formulário de coleta de dados
--   Modelo de classificação em perfis
--   Enquete ao vivo
+-   Formulário de coleta de dados (já testado)
+-   Modelo de classificação em perfis (já testadi)
 -   Projetor e internet
 
 ## Avaliação
@@ -155,7 +136,165 @@
 | Problemas com o modelo ou formulário   | Se o modelo não funcionar, ou o formulário não funcionar, perde o elemento prático de uma oficina     | Testar tudo antes. Ter materiais salvos. Ter versão impressa do formulário como alternativa.  |
 | Tempo insuficiente para todas as etapas  | As etapas podem se estender, comprometendo o encerramento e a coleta de dados.   | Fazer ensaio cronometrado antes da aplicação. Ter um cronômetro visível. Se necessário, encurtar etapa da oficina, mantendo o debate e o essencial.|
 
+## Primeira Aplicação — Registro e Análise
 
+### Contexto da Aplicação
+
+- **Data ou período:** `22/10`
+- **Local/contexto:** `Colégio Marista Arquidiocesano`
+- **Público atendido:** `Estudantes do segundo ano do Ensino Médio`
+- **Número aproximado de participantes:** `40`
+- **Duração efetiva:** `45 minutos`
+
+### O que Aconteceu e o que Aprendemos
+
+`O roteiro planejado inicialmente previa uma oficina de 45 minutos dividida em cinco etapas, com forte foco em cibersegurança e no uso de recursos tecnológicos individuais. A ideia era iniciar com a aplicação de um formulário sobre filmes, passar pela coleta de dados, explicar o Machine Learning na etapa de classificação, conduzir um debate ético sobre os perigos do uso indevido de dados (como golpes e phishing) e encerrar com a pergunta "Você é o cliente ou o produto?". No entanto, a aplicação real exigiu adaptações profundas no formato. A primeira mudança ocorreu na sequência de ensino: em vez de começar pela prática e explicar a teoria no meio, a equipe iniciou a oficina com uma explicação teórica sobre como a IA aprende e, em seguida, utilizou a avaliação de filmes (com notas de 1 a 5) como a atividade prática para consolidar o conceito. Essa inversão foi um grande acerto, pois os alunos puderam ver na prática a teoria funcionando, percebendo como os dados que eles mesmos geraram alimentaram o modelo de recomendações no telão.`
+
+`A segunda mudança foi de ordem logística: o planejamento dependia do uso de computadores e formulários digitais, mas houve a impossibilidade de utilizá-los de forma contínua durante a aplicação. Diante desse imprevisto técnico, a equipe precisou adaptar a dinâmica, usando o telão e recursos analógicos. A terceira e mais significativa mudança foi a exclusão do debate ético sobre cibersegurança e golpes, que estava previsto para durar 7 minutos. O tema de segurança digital foi completamente retirado da aplicação. Em vez disso, considerando que o público de 16 e 17 anos está focado no Enem e nos vestibulares, a equipe substituiu o encerramento pela apresentação do Gemini Notebook. Mostrou-se como a IA pode ser uma aliada prática nos estudos (resumindo PDFs, criando quizzes, video aulas, infográficos e etc.), o que gerou grande engajamento e conectou a tecnologia à realidade imediata dos alunos. Então, embora a aplicação tenha se afastado do roteiro original, especialmente pela ausencia do tópico de cibersegurança e ao uso de computadores, as adaptações realizadas foram bem avaliadas pelos alunos pois se aproximou da realidade deles no momento.`
+
+`Como mencionamos anteriormente, propomos uma oficina prática para que os participantes pudessem avaliar o funcionamento de um sistema de recomendação na prática:`
+
+> Acesse a [Oficina ofertada](https://ex071-2026s2.streamlit.app/). Como usamos uma ferramenta de hospedagem gratuita, o site não permanece disponível quando o tempo de inatividade é superior a 12 horas. Para o uso da ferramenta, deve-se selecionar a opção `Yes, get this app back up!`. Apesar das limitações, o serviço de hospedagem usado foi eficiente para que não fosse necessário realizar instalações, e que os alunos pudessem acessar intuitivamente. Realizou-se otimizações na segunda etapa para que o site de hospedagem comportasse o volume de acessos. E ainda contamos com o acesso local dos nossos equipamentos como segunda alternativa em possíveis imprevistos.
+
+
+![Tela Inicial](./imagens/tela.png)
+>Tela inicial do projeto prático.
+
+![Site inativo](./imagens/inatividade.png)
+>Imagem do site após um periodo de inatividade. Para esta ocorrência, selecione a opção: `Yes, get this app back up!` e aguarde o retorno.
+
+
+#### Imagens da primeira apresentação
+
+
+| | |
+| :---: | :---: |
+| ![Foto 1](./imagens/e1_0.jpg) | ![Foto 2](./imagens/e1_1.jpg) |
+
+### Evidências e Feedback
+
+> Apresente os principais resultados obtidos com os instrumentos previstos anteriormente, como respostas, observações, produções dos participantes ou feedback. Quando possível, informe quantas pessoas responderam. Diferencie observações, opiniões e conclusões; registre limitações da coleta. Não publique respostas identificáveis ou imagens sem autorização.
+
+`A coleta contou com a participação de 16 alunos. Os dados quantitativos (autoavaliação de 1 a 9) mostram um impacto positivo e claro: no gráfico pré oficina, as notas se concentravam entre 1 e 6 (68,8% deram notas 5 ou 6, e ninguém deu 8 ou 9). No gráfico pós oficina, as notas de 1 a 5 foram totalmente zeradas, e as respostas se concentraram nas notas 7, 8 e 9 (totalizando 87,6% das respostas). Isso evidencia de forma descritiva que os alunos se sentiam muito mais confiantes sobre o tema.`
+
+`Durante a prática observamos alto engajamento dos alunos durante a avaliação dos filmes. O grande acerto metodológico foi explicar a teoria primeiro e usar os dados gerados pelos próprios alunos para demonstrar as recomendações no telão. O encerramento com o Gemini Notebook também gerou grande interesse prático.`
+
+`Interpretação e Limitações:
+Concluimos que a oficina foi muito bem sucedida em ensinar como o Machine Learning funciona na prática. No entanto, a principal limitação foi o corte do debate sobre cibersegurança e golpes, o que representou uma perda no objetivo original de conscientização sobre riscos digitais. Além disso, falhas técnicas com os computadores exigiram adaptação total da equipe para outros formatos. A avaliação se baseou na comparação descritiva dos gráficos pré e pós e na observação direta das reações da turma. Não foram coletadas respostas identificáveis ou imagens sem autorização, preservando o anonimato dos participantes.`
+
+> Coleta de Dados por [formulário](https://docs.google.com/forms/d/1yPDDf6XYlwu_i575IVbj9jGu4txEPlIIX9HsFXsGswY/edit?ts=6aec8ba4#responses):
+>
+> ![Primeira pergunta](./imagens/feedback_01.png)
+>
+> ![Segunda pergunta](./imagens/feedback_02.png)
+>
+> ![Terceira pergunta](./imagens/feedback_03.png)
+
+## Plano de Aprimoramento para a Segunda Aplicação
+
+| Evidência ou dificuldade observada | Ajuste proposto | Resultado esperado |
+| --- | --- | --- |
+| `Falta de cibersegurança: golpes, phishing e privacidade (objetivo original) foram retirados para dar lugar ao Gemini Notebook, deixando uma lacuna na formação crítica sobre riscos digitais.` | `Reintroduzir o tema: bloco rápido de 5 a 7 min de “Alerta de Segurança” após a recomendação dos filmes, mostrando que os mesmos dados que recomendam filmes podem servir para golpes (ex.: anúncio falso de ingressos).` | `Conscientização sobre compartilhamento de dados e cumprimento do objetivo de cibersegurança, sem perder o engajamento do Gemini.` |
+| `Falha técnica com a hospedagem do servidor` | `Plano B obrigatório e testado: oficina 100% funcional só com telão ou servidor novo; testar a infraestrutura da escola antes e ter os arquivos do Gemini e do modelo de Machine Learning baixados.` | `Mais segurança na execução e menos estresse da equipe diante de imprevistos.` |
+| `Acerto no encerramento (Gemini Notebook): a ferramenta de estudos para o Enem gerou grande interesse e engajamento.` | `Manter a abordagem, conectando-a à cibersegurança (ex.: IA resumindo PDFs, com alerta sobre os riscos de subir documentos com dados pessoais).` | `Manter o alto engajamento, com viés mais crítico e seguro.` |
+| `Acerto na metodologia: explicar o Machine Learning e depois mostrar as recomendações geradas pelas notas dos alunos foi muito eficaz.` | `Manter a sequência didática: teoria, avaliação de filmes e demonstração da máquina funcionando.` | `Consolidação concreta e significativa do aprendizado de Machine Learning.` |
+
+### Preparação da Segunda Aplicação
+
+- **Situação da segunda aplicação:** `Já temos o projeto pronto e atualizado com os erros corrigidos, só falta marcar a data exata da aplicação.`
+- **Pendências prioritárias:** `Não é uma certeza que conseguiremos aplicar a atividade no mesmo colégio devido à reta final de provas (já estamos procurando uma outra alternativa)`
+- **Como verificaremos as melhorias:** `Aplicaremos o mesmo formulário, porém dessa vez com mais rigor nas avaliações devido a uma grande quantidade de formulários não respondidos e buscaremos corrigir os problemas citados nos feedbacks da aplicação anterior`
+
+## Documentação Final da Atividade
+### Materiais para Reutilização
+ - **Roteiro da Oficina:** Slides utilizados tiveram o proposito de fornecer contexto ao tema. Na primeira entrega restrito a Inteligência Artificial, enquanto na segunda entrega, exploramos também Cibersegurança. O roteiro de apresentação consiste em iniciar com um debate mais geral sobre IA, e em seguida especificar para o funcionamento de sistemas de recomendação.
+- **Slides:** Apresentação de Inteligência Artificial, Sistemas de Recomendação e implicações com base em notícias e observações de fontes consultadas (jornais, agências governamentais). 
+- **Dinâmicas prática** Um próprio [sistema de recomendação de filmes](https://ex071-2026s2.streamlit.app/) (em uma escala bem menor do que o utilizado em grandes plataformas, mas com funcionamento suficiente para o propósito do projeto). 
+- **Avaliação:** Formulário aos participantes para que avaliem o que foi visto na oficina, e sugestões/feedbacks.
+- **Divulgação e logística:** Feita com participantes conhecidos, buscamos o público e fizemos apresentações a uma série de grupos. Também gravamos um vídeo para explicar a oficina e a dinâmica prática.
+- **Código ou protótipos:** [Arquivos-fonte](https://github.com/guialmeidajose/ext-ia-ciberseguranca/tree/main/editions/2026.2/projects/eca-digital/arquivos%20do%20projeto). O [link](https://ex071-2026s2.streamlit.app/) é suficiente para uma próxima aplicação. A hospedagem do programa é gratuita e foi suficiente para o nosso propósito devido à praticidade de não ser necessário realizar instalações manuais para a execução do programa. No entanto, apresenta algumas limitações como o limite de memória em uso, além de ser necessário recarregar o site caso não haja acessos por 24 horas seguidas (o que é resolvido selecionando a opção `Yes, get this app back up!`).
+
+| Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
+| --- | --- | --- | --- |
+| Slides | Roteiro da oficina, facilita na progressão do debate, e também no controle do tempo | [Pasta do slide](https://github.com/guialmeidajose/ext-ia-ciberseguranca/tree/main/editions/2026.2/projects/eca-digital/slides) | Computador, visualizador de PDF, projetor |
+| Oficina Prática | Fornecer o link, explicar o sistema de recomendação de filmes utilizado, enfatizando a ocorrência de adaptação ao perfil de usuários (neste caso, participantes) | [Oficina prática](https://ex071-2026s2.streamlit.app/) | acesso à internet, computadores ou smartphones |
+| Formulário | Avalia o que os participantes aprenderam durante a oficina, e solicita comentários/feedbacks. Realizado ao final da oficina | [Link para o formulário](https://docs.google.com/forms/d/1UCujX9F5nn4UAjjGUT6sMQXsoHHyHXd4ri7toER9cKU/edit?ts=6b106dfb#responses)| Acesso a um equipamento com internet. |
+
+## Segunda Aplicação — Registro e Resultados
+
+- **Data ou período:** `16/11/2026 - 23/11/2026`
+- **Local/contexto:** `Locais variados conforme as disponibilidades dos participantes`
+- **Público atendido:** `Adolescentes de 14 a 17 anos`
+- **Número aproximado de participantes:** `18 participantes ao longo das apresentações`
+- **Duração efetiva:** `40 minutos`
+
+### Caracterização dos Participantes
+
+Como infelizmente ocorreu um conflito de agenda entre a escola em que mantinhamos um diálogo após a primeira aplicação, optamos por buscar pessoas conhecidas de nós participantes e apresentar para pequenos grupos em diferentes sessões de nossas apresentações. Também gravamos um vídeo para compor nosso material, e pedimos aos participantes que compartilhassem os conteúdos que fornecemos.
+
+| Informação | Primeira aplicação | Segunda aplicação |
+| --- | ---: | ---: |
+| Inscritos (se houve inscrição) | `Não houve inscrição` | `Não houve inscrição` |
+| Participantes presentes | 40 | 18 |
+| Respostas válidas à avaliação | 16 | 15 |
+| Faixa etária / etapa escolar / perfil profissional, se pertinente | Adolescentes do segundo ano do Ensino Médio | Adolescentes do Ensino Médio |
+| Contexto do público (ex.: escola, programa, comunidade) | Alunos do Colégio Marista | Adolescentes do Convívio dos integrantes do grupo  |
+
+> **Observação:** Participaram 18 pessoas ao longo do conjunto de 6 aplicações que realizamos no período para grupos menores. Houveram aplicações que nem todos os membros estiveram presentes. Esta decisão de realizar série de aplicações foi feita em decorrencia de impossibilidade de encontrar uma nova escola a tempo do final da disciplina.
+
+Material gravado para exposição teórica e prática da oficina:
+
+[![Assista ao vídeo](https://img.youtube.com/vi/EkFrdaGuYX4/0.jpg)](https://www.youtube.com/watch?v=EkFrdaGuYX4)
+
+### Evidências e Resultados da Avaliação
+
+
+
+| Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
+| --- | --- | --- | --- |
+| Demonstrar ao público que são feitas recomendações de acordo com cada perfil de usuário | Oficina prática sobre sistemas de recomendação de filmes | Filmes recomendados de acordo com suas avaliações. Bom retorno dos participantes à oficina | Um dos feedbacks obtidos na segunda aplicação foi de como agir diante do tipo de conteúdo que é recomendado ao perfil específico. Acreditamos que a oficina foi útil para informar aos participantes como publicações são direcionadas aos perfis, talvez pudessemos estudar com maior rigor em como lidar com esse fenômeno. |
+| Engajamento na oficina | Trazer temática de interesse da faixa etária, como filmes que o público adolescente tenham visto | Houve de fato um engajamento dos adolescentes por conta do interesse em filmes que seriam recomendados a eles |  No caso da segunda aplicação, por se tratar de grupos reduzidos, a diferença do contato entre os participantes foi notável quanto à repercusão entre eles durante a oficina |
+
+#### Imagens da segunda apresentação
+
+
+| | |
+| :---: | :---: |
+| ![Foto 1](./imagens/e2_0.jpg) | ![Foto 2](./imagens/e2_1.jpg) |
+
+**Feedbacks obtidos**:
+
+Coleta de Dados por [formulário](https://docs.google.com/forms/d/1UCujX9F5nn4UAjjGUT6sMQXsoHHyHXd4ri7toER9cKU/edit?ts=6b106dfb#responses):
+
+Avaliação do participante sobre o entendimento do tema antes da oficina:
+
+![Primeira pergunta](./imagens/f2_antes.png)
+
+Avaliação do participante sobre o entendimento do tema após a oficina:
+
+![Segunda pergunta](./imagens/f2_depois.png)
+
+Feedback/Comentario sobre a oficina:
+
+![Terceira pergunta](./imagens/comentarios.png)
+
+Avaliamos que conseguimos apresentar aos participantes uma discussão produtiva sobre recomendação de conteúdos em redes sociais a julgar pelas respostas do entendimento dos participantes sobre o tema antes e depois da aplicação. Tratamos sobre implicações de sistemas de recomendação ao final da palestra, abordando fenômenos como câmaras de eco, em que usuários recebem conteúdos de fácil assimilação ao seu perfil e gostos, e como anúncios falsos podem ser potencializados trazendo notícias como exemplo.
+
+Um dos feedbacks obtidos nessa segunda aplicação seria de como lidar com essas implicações, e acreditamos que necessitariamos de um esforço de pesquisa para fornecer uma resposta objetiva a essa pergunta. Mas ficamos satisfeitos de levantar discussão sobre um tema de tamanha relevância a um público que tem amplo contato com as redes sociais.
+
+## Análise Comparativa das Duas Aplicações
+
+| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
+| --- | --- | --- | --- | --- |
+| Estabilidade da oficina | O site não suportava alto número de acessos simultâneos. Na segunda turma da primeira aplicação, demonstramos em nossa própria máquina. | Otimizamos o programa desfazendo de bibliotecas mais pesadas que ocasionaram essa falha. | O programa menos pesado suportaria um maior numero de acessos simultâneos | Apesar de a falha já estar em radar antes da primeira aplicação, conseguimos resolver para a segunda aplicação |
+| Temática | Restrita à Inteligência Artificial | Conseguimos tratar sobre Cibersegurança de maneira que fizesse sentido na narrativa da apresentação | Tratamos inicialmente sobre Inteligência Artificial e Sistemas de recomendação, e posteriormente compartilhamos notícias de golpes que podem ser potencializados em alcance de redes sociais por meio de algoritmos de recomendação (anúncios) | A mudança foi muito produtiva para a oficina, pois com exemplos e implicações reais materializa um conceito que a primeira vista pode ser abstrato |
+| Apresentação | Em turma escolar | Não apresentamos em uma turma escolar como na primeira aplicação |Apresentamos para grupos de adolescentes que temos contato | Pela falta de datas devido aos calendários escolares e tempo curto entre as duas aplicações, tivemos que procurar pessoas dessa faixa etária para demonstrar o projeto de extensão |
+
+### Resultados, Limitações e Lições Aprendidas
+
+  Ao longo da disciplina, fizemos pesquisas sobre o tema para compartilhar durante a oficina. Inicialmente, tratariamos sobre cibersegurança para crianças, no entanto, conseguimos agendar uma apresentação apenas para turmas de Ensino Médio. Com a mudança de público, também decidimos mudar de tema, e optamos por apresentar uma oficina sobre INteligência Artificial. Um dos integrantes da equipe tinha um projeto prático sobre sistemas de recomendação de filmes, e pensando em conseguir maior engajamento dos adolescentes pelo interesse que essa faixa etária demonstra em cultura pop, redes sociais, e acesso à informação, avaliamos que fomos bem sucedidos ao notar interesse expontâneo pela oficina ofertada. 
+  
+ Na segunda aplicação, tivemos conflito de agendamento com a escola que iriamos ofertar por conta do calendário escolar. Para contornar o problema, buscamos o nosso público alvo para apresentar o nosso projeto. Sentimos muito a falta de interação entre os alunos, pois com grupos reduzidos, o contato entre os participantes foi notavelmente menor.
 
 ## Referências
 
@@ -166,3 +305,5 @@
 -   `NG, Andrew. Unsupervised Learning, Recommenders, Popularity Matching. Machine Learning Specialization. DeepLearning.AI; Stanford University. Disponível na plataforma Coursera. Acesso em: set. 2026.`
   
 -   `SABIÁ: inteligência artificial à brasileira. Apresentação: Bruno Franchi, Luana Vicentin e Amira Dergham. Campinas: BI0S (Brazilian Institute of Data Science)/Unicamp, 2024-. Podcast. Disponível em: Spotify. Acesso em: 16 out. 2026.`
+  
+-   `J. Murel e E. Kavlakoglu, "O que é filtragem colaborativa?", IBM, 21 mar. 2024. [Online]. Disponível em: https://www.ibm.com/br-pt/think/topics/collaborative-filtering. [Acesso em: 1 dez. 2026].`
