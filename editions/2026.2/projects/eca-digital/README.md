@@ -205,7 +205,7 @@ Concluimos que a oficina foi muito bem sucedida em ensinar como o Machine Learni
 
 | Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
 | --- | --- | --- | --- |
-| Slides | Roteiro da oficina, facilita na progressão do debate, e também no controle do tempo | pasta slide | Computador, visualizador de PDF, projetor |
+| Slides | Roteiro da oficina, facilita na progressão do debate, e também no controle do tempo | [Pasta do slide](https://github.com/guialmeidajose/ext-ia-ciberseguranca/tree/main/editions/2026.2/projects/eca-digital/slides) | Computador, visualizador de PDF, projetor |
 | Oficina Prática | Fornecer o link, explicar o sistema de recomendação de filmes utilizado, enfatizando a ocorrência de adaptação ao perfil de usuários (neste caso, participantes) | [Oficina prática](https://ex071-2026s2.streamlit.app/) | acesso à internet, computadores ou smartphones |
 | Formulário | Avalia o que os participantes aprenderam durante a oficina, e solicita comentários/feedbacks. Realizado ao final da oficina | [Link para o formulário](https://docs.google.com/forms/d/1UCujX9F5nn4UAjjGUT6sMQXsoHHyHXd4ri7toER9cKU/edit?ts=6b106dfb#responses)| Acesso a um equipamento com internet. |
 
