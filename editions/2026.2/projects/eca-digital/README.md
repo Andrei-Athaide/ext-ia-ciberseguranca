@@ -160,6 +160,9 @@
 ![Tela Inicial](./imagens/tela.png)
 >Tela inicial do projeto prático.
 
+![Site inativo](./imagens/inatividade.png)
+>Imagem do site após um periodo de inatividade. Para esta ocorrência, selecione a opção: `Yes, get this app back up!` e aguarde o retorno.
+
 ### Evidências e Feedback
 
 > Apresente os principais resultados obtidos com os instrumentos previstos anteriormente, como respostas, observações, produções dos participantes ou feedback. Quando possível, informe quantas pessoas responderam. Diferencie observações, opiniões e conclusões; registre limitações da coleta. Não publique respostas identificáveis ou imagens sem autorização.
